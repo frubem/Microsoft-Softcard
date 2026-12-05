@@ -1,0 +1,17 @@
+approx. 150 ppi in docs/board_photo.jpg
+
+board dimensions: 7.25x2.65"
+edge connector .367" to left of right edge
+
+chip layout: numeric order top to bottom, left to right
+
+U1 pin 1: 150 mils from left edge, 800 mils from top edge
+U2 pin 1: 733 mils below U1
+U3 pin 1: 733 mils below U2
+U4 pin 1: 1080 mils to right of U1
+U7 pin 1: 1080 mils to right of U4
+U10 pin 1: 1586 mils to right of U7
+U11 pin 1: 1546 mils to right of U8
+U13 pin 1: 1200 mils to right of U11
+U15 pin 1: 2273 mils to right of U10
+U16 pin 1: 1100 mils to right of U13
