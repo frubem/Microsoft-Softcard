@@ -1,7 +1,7 @@
 Microsoft Softcard
 ==================
 
-![board photo](./docs/board_photo.jpg)
+![board photo](./images/board_photo.jpg)
 
 I've been on a cloning-hardware-in-KiCad kick lately, and I have one of
 these kicking around someplace, so I might as well document it for the
